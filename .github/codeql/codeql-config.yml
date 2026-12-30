@@ -1,0 +1,7 @@
+# What CodeQL scans: everything here except the original files of other projects. The default setup reads
+# this file through the repository property github-codeql-config-file = ./.github/codeql/codeql-config.yml
+name: SDOS CPython expansion
+
+paths-ignore:
+  - vendor/zlib
+  - vendor/cpython/source
