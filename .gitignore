@@ -1,0 +1,4 @@
+# Downloaded by vendor/cpython/build/source.py
+/vendor/cpython/source/
+__pycache__/
+*.pyc

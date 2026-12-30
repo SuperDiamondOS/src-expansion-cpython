@@ -1,0 +1,7 @@
+{
+  "vendors": [
+    {"folder": "musl"},
+    {"folder": "bearssl"},
+    {"folder": "zlib"}
+  ]
+}

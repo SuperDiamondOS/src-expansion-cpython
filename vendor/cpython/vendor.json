@@ -1,0 +1,10 @@
+{
+  "license_directory": "licenses",
+  "folder": "cpython",
+  "repo": "https://github.com/python/cpython",
+  "version": "3.13.18",
+  "source": "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tar.xz",
+  "archive_sha256": "abb0102e6d4ae027509bcb82327d9dd85515b44a3ba8ad538cfc5e9847029f68",
+  "license": "PSF-2.0",
+  "integration": "/SDOS/TERM/TOOLS/PYTHON3.BIN and /SDOS/PROGRAMS/CPYTHON, x86_64, ring 3, on vendor/musl, selected with src_expansions/cpython. The source is not in this folder: build/source.py downloads it into source/ (this version or a newer 3.13, or CPYTHON_SOURCE_VERSION), unmodified, without tests, Doc, idlelib, turtledemo, tkinter, ensurepip and the files of other platforms. build/sdos has the SDOS modules (_sdosmodule.c, Lib/) that build.sh and pack.py add."
+}
