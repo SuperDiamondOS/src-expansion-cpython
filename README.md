@@ -12,7 +12,7 @@ Clone this repository into `src_expansions/cpython` of an SDOS checkout. The fol
 ```sh
 git clone https://github.com/SuperDiamondOS/SDOS.git
 cd SDOS
-git clone https://github.com/SuperDiamondOS/src-extension-cpython.git src_expansions/cpython
+git clone https://github.com/SuperDiamondOS/src-expansion-cpython.git src_expansions/cpython
 ```
 
 Build SDOS as its `BUILD.MD` describes, with the expansion selected:
