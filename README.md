@@ -53,6 +53,10 @@ Other versions are used as python.org sends them.
 | `vendor/zlib` | zlib 1.3.1, unmodified |
 | `static_files` | The example |
 
+## Security
+
+Please report security problems privately: [security policy](.github/SECURITY.md).
+
 ## Licence
 
 The SDOS parts are under the GNU GPL version 3, see `LICENSE`. CPython (PSF licence) and zlib have their
